@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FILTERED | The Pressure to Look Perfect Online</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #F8F1ED;
+  color: #38242A;
+  line-height: 1.7;
+}
+
+/* NAVIGATION */
+
+header {
+  background: #FFFDFC;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #E5D2CE;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  color: #792D40;
+}
+
+nav a {
+  text-decoration: none;
+  color: #541C2B;
+  margin-left: 18px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #B87583;
+}
+
+/* HERO SECTION */
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #541C2B, #792D40);
+  color: #FFF8F4;
+}
+
+.hero h1 {
+  font-size: clamp(55px, 10vw, 90px);
+  margin: 12px 0;
+  color: #F5E9E2;
+  letter-spacing: 12px;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 18px auto;
+  color: #F8EDE9;
+  font-size: 17px;
+}
+
+.tag {
+  color: #B87583;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.hero .tag {
+  color: #E9C7C8;
+}
+
+.button {
+  display: inline-block;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 30px;
+  background: #792D40;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 12px;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #541C2B;
+  transform: translateY(-2px);
+}
+
+.hero .button {
+  background: #F5E9E2;
+  color: #541C2B;
+}
+
+.hero .button:hover {
+  background: #EED9D8;
+}
+
+/* MAIN CONTENT */
+
+.container {
+  max-width: 950px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+section {
+  background: #FFFDFC;
+  padding: 35px;
+  margin: 28px 0;
+  border-radius: 18px;
+  border: 1px solid #EADBD6;
+  box-shadow: 0 5px 20px #541C2B12;
+}
+
+h2 {
+  color: #792D40;
+  font-size: 29px;
+  line-height: 1.3;
+}
+
+h3 {
+  color: #792D40;
+}
+
+.tag {
+  color: #A65F70;
+}
+
+/* INTERACTIVE ACTIVITY */
+
+.scenario {
+  background: #F5E9E2;
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.choice {
+  flex: 1;
+  min-width: 160px;
+  padding: 16px;
+  border: 1px solid #C99AA2;
+  border-radius: 12px;
+  background: #FFFDFC;
+  color: #541C2B;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.choice:hover {
+  background: #EED9D8;
+  transform: translateY(-2px);
+}
+
+#feedback {
+  display: none;
+  background: #FFFDFC;
+  color: #541C2B;
+  padding: 20px;
+  margin-top: 20px;
+  border-left: 5px solid #792D40;
+  border-radius: 10px;
+}
+
+/* REFLECTION */
+
+textarea {
+  width: 100%;
+  min-height: 130px;
+  padding: 16px;
+  border: 1px solid #C99AA2;
+  border-radius: 12px;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  background: #FFFDFC;
+  color: #38242A;
+  resize: vertical;
+}
+
+textarea:focus {
+  outline: 2px solid #B87583;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 35px 20px;
+  background: #541C2B;
+  color: #F5E9E2;
+  font-size: 13px;
+}
+
+footer strong {
+  letter-spacing: 3px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media(max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 0 7px;
+  }
+
+  .hero {
+    padding: 75px 20px;
+  }
+
+  .hero h1 {
+    letter-spacing: 6px;
+  }
+
+  section {
+    padding: 23px;
+  }
+
+  .choices {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+  <div class="logo">FILTERED.</div>
+
+  <nav>
+    <a href="#issue">The Issue</a>
+    <a href="#activity">Activity</a>
+    <a href="#reflection">Reflect</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+
+<div class="hero">
+
+  <p class="tag">BEAUTY • TECHNOLOGY • GENDER</p>
+
+  <h1>FILTERED</h1>
+
+  <p><strong>The Pressure to Look Perfect Online.</strong></p>
+
+  <p>
+    Beauty filters can be fun, but they can also influence
+    how we see ourselves and what we consider beautiful.
+    Let's explore the pressure behind the perfect online image.
+  </p>
+
+  <a href="#issue" class="button">EXPLORE THE PROJECT</a>
+
+</div>
+
+<div class="container">
+
+<!-- SECTION 1 -->
+
+<section id="issue">
+
+  <p class="tag">01 — UNDERSTAND</p>
+
+  <h2>When a Filter Becomes the Standard</h2>
+
+  <p>
+    Social media beauty filters can smooth skin, change facial
+    features, and create an edited version of someone's appearance.
+    Although these tools may seem harmless, repeated exposure to
+    edited images can make unrealistic beauty ideals appear normal.
+  </p>
+
+  <p>
+    Women and girls can experience particular pressure to look
+    attractive, polished, and camera-ready online. These
+    expectations can influence how people present themselves
+    and how they evaluate their own appearance.
+  </p>
+
+  <p>
+    The problem is not simply the use of filters. It is also about
+    the beauty standards that influence why people feel they need them.
+  </p>
+
+</section>
+
+<!-- SECTION 2 -->
+
+<section id="activity">
+
+  <p class="tag">02 — INTERACTIVE ACTIVITY</p>
+
+  <h2>What Would You Choose?</h2>
+
+  <p>
+    Imagine that you have taken a selfie to share on social media.
+    You like the picture, but you notice a beauty filter that
+    smooths your skin and changes your facial features.
+  </p>
+
+  <div class="scenario">
+
+    <h3>Your selfie is ready. What do you do?</h3>
+
+    <p>Choose one of the following:</p>
+
+    <div class="choices">
+
+      <button class="choice" onclick="choose('filter')">
+        APPLY THE FILTER
+      </button>
+
+      <button class="choice" onclick="choose('original')">
+        POST THE ORIGINAL
+      </button>
+
+      <button class="choice" onclick="choose('private')">
+        KEEP IT PRIVATE
+      </button>
+
+    </div>
+
+    <div id="feedback" role="status" aria-live="polite"></div>
+
+  </div>
+
+  <p>
+    There is no right or wrong choice. Your decision may reflect
+    your confidence, personal preferences, or the expectations
+    you experience online.
+  </p>
+
+</section>
+
+<!-- SECTION 3 -->
+
+<section id="reflection">
+
+  <p class="tag">03 — REFLECT</p>
+
+  <h2>Who Decides What Beautiful Looks Like?</h2>
+
+  <p>
+    Think about the images you see every day on social media.
+    How might beauty filters influence what people expect from
+    themselves and from others?
+  </p>
+
+  <p>
+    Consider these questions:
+  </p>
+
+  <ul>
+    <li>Do filters change how we perceive our natural appearance?</li>
+    <li>Why do people sometimes feel pressured to edit their photos?</li>
+    <li>Can social media promote more diverse representations of beauty?</li>
+  </ul>
+
+  <textarea
+    id="thought"
+    placeholder="Write your thoughts and reflections here..."
+  ></textarea>
+
+  <br>
+
+  <button class="button" onclick="saveThought()">
+    SAVE MY REFLECTION
+  </button>
+
+  <p id="saved" aria-live="polite"></p>
+
+  <p>
+    <small>
+      Your reflection is not uploaded or sent to a server.
+    </small>
+  </p>
+
+</section>
+
+<!-- COURSE CONNECTIONS -->
+
+<section>
+
+  <p class="tag">COURSE CONNECTIONS</p>
+
+  <h2>Connecting the Issue to Gender and Media</h2>
+
+  <h3>Unit 3 — Representation and the Gaze</h3>
+
+  <p>
+    Images do not simply reflect reality. They help construct
+    meanings and influence how people see themselves and others.
+    The concept of the gaze also helps us understand the pressure
+    of being looked at and evaluated.
+  </p>
+
+  <h3>Unit 4 — Gender and Technology</h3>
+
+  <p>
+    Technology and gender relations shape one another. Digital
+    tools can reinforce existing expectations about appearance,
+    but people can also question and challenge those expectations.
+  </p>
+
+</section>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <strong>FILTERED.</strong>
+
+  <p>The Pressure to Look Perfect Online</p>
+
+  <p>A Multimedia Mini-Prototype for MMS 111</p>
+
+  <p>Created by Ian Louis Morata</p>
+
+</footer>
+
+<!-- INTERACTIVE JAVASCRIPT -->
+
+<script>
+
+function choose(choice) {
+
+  const feedback = document.getElementById("feedback");
+
+  const messages = {
+
+    filter:
+    "Applying a filter may feel creative or confidence-boosting. But ask yourself: am I choosing this because I enjoy the effect, or because I feel my natural appearance is not good enough?",
+
+    original:
+    "Posting the original can be a way of expressing yourself as you are. It reminds us that real appearances do not need to be edited to deserve appreciation.",
+
+    private:
+    "Keeping the photo private is also a valid decision. Your appearance does not need to be displayed or approved by an online audience."
+
+  };
+
+  feedback.style.display = "block";
+
+  feedback.innerHTML =
+    "<strong>Your reflection:</strong><br><br>" + messages[choice];
+
+}
+
+function saveThought() {
+
+  const thought = document.getElementById("thought").value;
+
+  const saved = document.getElementById("saved");
+
+  if (thought.trim() === "") {
+
+    saved.textContent = "Please write a reflection first.";
+
+  } else {
+
+    saved.textContent =
+      "Thank you for reflecting! Your thoughts are yours to keep.";
+
+  }
+
+}
+
+</script>
+
+</body>
+</html>
